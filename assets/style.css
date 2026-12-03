@@ -113,7 +113,15 @@ p { margin: 0; }
   font-size: clamp(15px, 1.3vw, 17px);
   color: var(--muted);
   line-height: 1.85;
+  text-wrap: pretty;
 }
+
+/* 不让词组被拆到两行（用于避免中文孤字） */
+.nw { white-space: nowrap; }
+
+/* 宽屏下在这句中间主动换行，避免出现半截短句 */
+.br-lg { display: none; }
+@media (min-width: 900px) { .br-lg { display: inline; } }
 
 .section--ink .lead { color: #A9C6C0; }
 
