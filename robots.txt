@@ -15,4 +15,4 @@ Allow: /
 User-agent: Baiduspider
 Allow: /
 
-Sitemap: https://www.geo-ready.cn/sitemap.xml
+Sitemap: https://oneboy232.github.io/geo-ready-site/sitemap.xml

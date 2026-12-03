@@ -38,8 +38,8 @@ python3 -m http.server 8000
 | 位置 | 当前占位 | 换成 |
 |---|---|---|
 | 微信二维码 | `assets/wechat-qr.png` | 换新版时替换此文件即可 |
-| `robots.txt` / `sitemap.xml` | `www.geo-ready.cn` | 真实域名 |
-| `index.html` 中 JSON-LD | 同上 | 同上 |
+| `robots.txt` / `sitemap.xml` | `https://oneboy232.github.io/geo-ready-site/` | 换自定义域名时改这两处 |
+| `index.html` 中 JSON-LD 的 `url` | 同上 | 同上 |
 | 表单 `app.js` | 仅前端提示 | 接真实接口（见下） |
 
 ## 接表单
