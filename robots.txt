@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# 欢迎 AI 检索类爬虫引用本站内容
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Bytespider
+Allow: /
+User-agent: Baiduspider
+Allow: /
+
+Sitemap: https://www.geo-ready.cn/sitemap.xml

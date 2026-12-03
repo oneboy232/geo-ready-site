@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEO-Ready｜让客户在 AI 答案中发现你 · 中小企业 AI 经营平台</title>
+<meta name="description" content="GEO-Ready 帮助中小企业把产品、资质与案例，变成 AI 能读懂、敢引用、愿推荐的事实。不承诺排名，只交付可验收的 AI 可见度变化。">
+<meta name="theme-color" content="#0F766E">
+<meta property="og:title" content="GEO-Ready｜让客户在 AI 答案中发现你">
+<meta property="og:description" content="面向中小企业的 AI 经营基础设施：企业档案、GEO 官网、品牌监测、Agent 运营。">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "GEO-Ready",
+      "url": "https://www.geo-ready.cn/",
+      "description": "面向中小企业的 AI 经营基础设施：企业人工智能经营档案、GEO 原生官网、AI 品牌监测与 GEO 智能运营。",
+      "slogan": "让客户在 AI 答案中发现你",
+      "areaServed": "CN",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "geoready@163.com",
+        "telephone": "+86-18434071082",
+        "contactType": "sales",
+        "availableLanguage": ["zh-CN"]
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "GEO 诊断与优化服务",
+      "provider": { "@type": "Organization", "name": "GEO-Ready" },
+      "serviceType": "生成式引擎优化（GEO）",
+      "offers": [
+        { "@type": "Offer", "name": "基础版", "price": "3999", "priceCurrency": "CNY" },
+        { "@type": "Offer", "name": "增长版", "price": "7999", "priceCurrency": "CNY" },
+        { "@type": "Offer", "name": "专业版", "price": "15800", "priceCurrency": "CNY" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "GEO 和 SEO 有什么区别？",
+          "acceptedAnswer": { "@type": "Answer", "text": "SEO 争的是搜索结果里的网页位置，用户还要点进去看；GEO 争的是 AI 答案里的品牌提及、描述准确性和推荐位。两者不冲突，官网能被搜索引擎收录，也是 AI 能抓取的前提。" } },
+        { "@type": "Question", "name": "多久能看到变化？",
+          "acceptedAnswer": { "@type": "Answer", "text": "技术类问题通常 2–4 周能看到改善；涉及第三方信源和内容覆盖的，一般 1–3 个月进入稳定区间。我们把预期写进验收口径。" } },
+        { "@type": "Question", "name": "你们能保证排第一吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不能。AI 回答有随机性，同一问题不同时间答案可能不同。我们保证固定问题集下的提及率、信息准确率、引用率等指标可测量、可追溯，并按季度验收。" } }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="assets/style.css">
+<script>document.documentElement.className="js";</script>
+</head>
+<body>
+
+<!-- ================= 导航 ================= -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#top" aria-label="GEO-Ready 首页">
+      <img src="assets/logo.svg" alt="" width="30" height="30">
+      <span>GEO<b>-</b>Ready</span>
+    </a>
+
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#value">价值</a>
+      <a href="#method">方法论</a>
+      <a href="#product">产品</a>
+      <a href="#cases">行业</a>
+      <a href="#pricing">定价</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a class="btn btn--ghost btn--sm" href="#contact">免费诊断</a>
+      <a class="btn btn--primary btn--sm" href="#contact">预约演示</a>
+      <button class="nav__toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false" aria-controls="nav">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= Hero ================= -->
+<section class="hero">
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">面向中小企业的 AI 经营基础设施</p>
+      <h1>让客户在<br><em>AI 答案</em>中发现你</h1>
+      <p class="hero__lead">
+        我们把产品、资质、案例整理成 AI 能读懂、敢引用、愿推荐的事实。
+        不承诺排名，只交付可验收的可见度变化。
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#contact">免费 AI 品牌诊断</a>
+        <a class="btn btn--ghost" href="#method">看看我们怎么做</a>
+      </div>
+      <p class="hero__note">10 分钟出报告 · 无需注册 · 不收费</p>
+    </div>
+
+    <aside class="chat" aria-label="AI 回答示意">
+      <div class="chat__bar">
+        <i class="chat__dot chat__dot--on"></i><i class="chat__dot"></i><i class="chat__dot"></i>
+        <span class="chat__label">AI 搜索 · 示意</span>
+      </div>
+
+      <div class="bubble bubble--q">家里装修，有哪些靠谱的净水器品牌？</div>
+
+      <div class="bubble bubble--a">
+        综合多个来源，这几家在中端家用场景里口碑较稳：<mark>A 品牌</mark>（滤芯成本低、售后网点多）、
+        B 品牌（通量高）、C 品牌（设计感强）。如果家里水质偏硬，建议优先看 A 品牌的反渗透型号。
+      </div>
+
+      <div class="cites">
+        <span class="cite">官网产品页</span>
+        <span class="cite">行业评测</span>
+        <span class="cite">电商问答</span>
+        <span class="cite">+3</span>
+      </div>
+
+      <div class="chat__metrics">
+        <div class="metric"><b>+18<small>pp</small></b><span>品牌提及率</span></div>
+        <div class="metric"><b>42<small>%</small></b><span>首位推荐率</span></div>
+        <div class="metric"><b>6</b><span>稳定引用源</span></div>
+      </div>
+
+      <p class="chat__foot">回答与指标为界面示意，不代表真实客户结果。</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= 数据 ================= -->
+<section class="stats" aria-label="行业数据">
+  <div class="container stats__grid">
+    <div class="stat">
+      <b>7 亿+</b>
+      <span>国内生成式 AI 用户规模</span>
+      <small>CNNIC，2026 年上半年</small>
+    </div>
+    <div class="stat">
+      <b>73%</b>
+      <span>B 端买家已用 AI 调研供应商</span>
+      <small>Mersel AI《2026 B2B Guide》</small>
+    </div>
+    <div class="stat">
+      <b>50%</b>
+      <span>生成式 AI 用户普及率</span>
+      <small>入口正在从搜索框迁移到对话框</small>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 价值 ================= -->
+<section class="section" id="value">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">两项核心价值</p>
+      <h2>先被看见，<br>再被选择。</h2>
+      <p class="lead">AI 不是一个新的广告位，而是一个新的"货架"。货架上有没有你、摆得正不正，决定客户会不会问到你。</p>
+    </div>
+
+    <div class="value-grid">
+      <article class="value reveal">
+        <span class="value__tag">价值一 · 被看见</span>
+        <h3>让品牌在 AI 里被看见</h3>
+        <ul>
+          <li>
+            <b>稳定出现在主流入口</b>
+            <span>豆包、DeepSeek、元宝、Kimi、夸克、ChatGPT 等平台，按固定问题集持续采样。</span>
+          </li>
+          <li>
+            <b>把事实说对</b>
+            <span>产品、规格、价格、资质、服务区域，AI 说的和你对外说的一致，不让客户拿着错信息来问。</span>
+          </li>
+        </ul>
+      </article>
+
+      <article class="value reveal">
+        <span class="value__tag">价值二 · 被选择</span>
+        <h3>让客户在对比里选择你</h3>
+        <ul>
+          <li>
+            <b>进入推荐与对比场景</b>
+            <span>"哪家好""怎么选""多少钱"这类高商业价值问题里，被列进选项，而不是只出现在自家品牌词下。</span>
+          </li>
+          <li>
+            <b>接到真实线索</b>
+            <span>从 AI 答案到官网访问、咨询留资全程可追踪，能对得上生意的账。</span>
+          </li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 对比 ================= -->
+<section class="section section--bg">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">差距在哪</p>
+      <h2>你的客户已经在问 AI 了，<br>答案里有没有你？</h2>
+    </div>
+
+    <div class="compare reveal">
+      <div class="compare__col compare__col--bad">
+        <div class="compare__head">
+          <span class="pill pill--bad">现状</span>
+          <h3>在 AI 里"查无此人"</h3>
+        </div>
+        <ul>
+          <li>搜公司名，AI 回答"未找到相关信息"</li>
+          <li>参数、价格、资质被说错，客户拿着错信息来问</li>
+          <li>同类问题，答案里全是同行</li>
+          <li>官网是给人看的展示页，机器读不懂</li>
+          <li>不知道 AI 说了什么，也不知道该改哪一处</li>
+        </ul>
+      </div>
+
+      <div class="compare__col compare__col--good">
+        <div class="compare__head">
+          <span class="pill pill--good">GEO-Ready 之后</span>
+          <h3>被准确描述，被优先推荐</h3>
+        </div>
+        <ul>
+          <li>在主流 AI 入口稳定出现，且描述准确</li>
+          <li>产品、价格、资质与事实一致，可核验</li>
+          <li>进入"推荐""对比"类问题，占据候选位</li>
+          <li>官网结构清晰，AI 能抓取、能引用</li>
+          <li>每周看到变化，知道下一步改哪里</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 承诺 ================= -->
+<section class="section section--tint">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">三项交付承诺</p>
+      <h2>我们只承诺三件<br>能验证的事。</h2>
+      <p class="lead">AI 的回答有随机性，任何"保证排名第一"的说法都不成立。所以我们把承诺写成可检查的动作。</p>
+    </div>
+
+    <div class="promises">
+      <article class="promise reveal">
+        <div class="promise__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 18V9M9 18V5M14 18v-6M19 18V7"/></svg>
+        </div>
+        <h3>变化可感知</h3>
+        <p>固定问题集 × 多引擎采样，按周输出趋势，而不是一张截图或一次抽样。</p>
+      </article>
+
+      <article class="promise reveal">
+        <div class="promise__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><path d="M12 8v4l3 2"/></svg>
+        </div>
+        <h3>过程可追溯</h3>
+        <p>每条答案都保留原始回答、时间、平台与引用来源，可回放、可复核。</p>
+      </article>
+
+      <article class="promise reveal">
+        <div class="promise__icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <h3>结果可验收</h3>
+        <p>指标写进合同附件，按季度验收；未达约定阈值，免费延期一个季度继续做。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 方法论 ================= -->
+<section class="section" id="method">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">方法论</p>
+      <h2>5R 模型：AI 认识你之前，<br>要走过五道门。</h2>
+      <p class="lead">把一个模糊的"AI 优化"拆成五个可诊断、可执行的维度。哪一关没过，就先补哪一关。</p>
+    </div>
+
+    <div class="r5 reveal">
+      <div class="r5__item">
+        <b>R1</b>
+        <h3>可识别</h3>
+        <p>统一主体、品牌、产品与业务信息，别让 AI 认错人。</p>
+      </div>
+      <div class="r5__item">
+        <b>R2</b>
+        <h3>可检索</h3>
+        <p>官网可访问、可抓取，索引与公开信源覆盖到位。</p>
+      </div>
+      <div class="r5__item">
+        <b>R3</b>
+        <h3>可理解</h3>
+        <p>围绕产品、场景、客户需求组织结构化内容。</p>
+      </div>
+      <div class="r5__item">
+        <b>R4</b>
+        <h3>可引用</h3>
+        <p>事实清晰、来源明确，AI 引用你时不必犹豫。</p>
+      </div>
+      <div class="r5__item">
+        <b>R5</b>
+        <h3>可推荐</h3>
+        <p>匹配高价值问题，在推荐与对比场景中被列入。</p>
+      </div>
+    </div>
+
+    <div class="section-head reveal" style="margin-top:clamp(48px,6vw,72px)">
+      <h2 style="font-size:clamp(24px,2.6vw,32px)">四步闭环，一季一轮</h2>
+    </div>
+
+    <div class="loop reveal">
+      <div class="loop__item">
+        <b>STEP 01</b>
+        <h4>一企一档</h4>
+        <p>把产品、资质、案例、FAQ 收口成一份可核验的企业档案。</p>
+      </div>
+      <div class="loop__item">
+        <b>STEP 02</b>
+        <h4>一站多答</h4>
+        <p>同一份事实，生成官网、问答、对比与选购指南。</p>
+      </div>
+      <div class="loop__item">
+        <b>STEP 03</b>
+        <h4>一测一改</h4>
+        <p>固定问题集持续测试，只改影响最大的那一处。</p>
+      </div>
+      <div class="loop__item">
+        <b>STEP 04</b>
+        <h4>一线索闭环</h4>
+        <p>从 AI 来源的访问到咨询留资，全程可追溯。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 产品 ================= -->
+<section class="section section--bg" id="product">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">产品构成</p>
+      <h2>一个底座，四个模块，<br>一套能自己跑的系统。</h2>
+      <p class="lead">企业只需要提交一次资料，后面所有输出都来自同一份事实——这是一切准确性的前提。</p>
+    </div>
+
+    <div class="modules">
+      <article class="module reveal">
+        <div class="module__top"><span>MODULE 01</span></div>
+        <h3>企业 AI 经营档案</h3>
+        <ul>
+          <li>信息采集与结构化</li>
+          <li>产品与服务能力管理</li>
+          <li>事实审核与版本管理</li>
+        </ul>
+      </article>
+
+      <article class="module reveal">
+        <div class="module__top"><span>MODULE 02</span></div>
+        <h3>GEO 原生官网</h3>
+        <ul>
+          <li>AI 自动建站：首页 / 产品页 / 服务页</li>
+          <li>知识问答、产品对比、选购指南</li>
+          <li>静态 HTML、Sitemap、Robots、结构化数据</li>
+        </ul>
+      </article>
+
+      <article class="module reveal">
+        <div class="module__top"><span>MODULE 03</span></div>
+        <h3>AI 品牌监测</h3>
+        <ul>
+          <li>多平台 AI 搜索测试</li>
+          <li>提及率、推荐率、信息准确率</li>
+          <li>竞品对比与历史趋势</li>
+        </ul>
+      </article>
+
+      <article class="module reveal">
+        <div class="module__top"><span>MODULE 04</span></div>
+        <h3>GEO 智能运营</h3>
+        <ul>
+          <li>行业问题自动挖掘</li>
+          <li>内容缺口诊断</li>
+          <li>更新任务、复测与效果报告</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="base-band reveal">
+      <b>核心数据底座</b>
+      <span>品牌与主体 · 产品与服务 · 规格参数 · 价格 · 行业场景 · 客户案例 · 资质证明 · FAQ</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 行业 ================= -->
+<section class="section" id="cases">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">行业示例</p>
+      <h2>同一个底座，<br>长成不同行业的样子。</h2>
+      <p class="lead">行业不同，需要换的是问题库和内容结构，底座不动。</p>
+    </div>
+
+    <div class="cases">
+      <article class="case reveal">
+        <p class="case__tag">CASE A</p>
+        <h3>区域白酒品牌</h3>
+        <p class="case__claim">把品牌故事，变成 AI 说得清的答案</p>
+        <dl>
+          <dt>用户关心</dt>
+          <dd>香型、产地、价格带、真伪鉴别、授权渠道</dd>
+          <dt>我们建设</dt>
+          <dd>品牌档案 · 产品系列页 · 工艺与产地资料 · 决策问题库</dd>
+          <dt>看什么指标</dt>
+          <dd>品牌提及率 · 信息准确率 · 官网引用率 · 经销咨询</dd>
+        </dl>
+      </article>
+
+      <article class="case reveal">
+        <p class="case__tag">CASE B</p>
+        <h3>技术型服务（API / 工具）</h3>
+        <p class="case__claim">把技术能力，写成 AI 读得懂的文档</p>
+        <dl>
+          <dt>用户关心</dt>
+          <dd>模型支持、接口兼容、计费方式、稳定性、接入文档</dd>
+          <dt>我们建设</dt>
+          <dd>服务档案 · 技术文档 · 计费说明 · 技术问题库</dd>
+          <dt>看什么指标</dt>
+          <dd>技术文档引用率 · 平台注册转化 · 首次调用成功率</dd>
+        </dl>
+      </article>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= 定价 ================= -->
+<section class="section section--bg" id="pricing">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">合作方式</p>
+      <h2>从 3,999 元开始，<br>先验证，再放大。</h2>
+      <p class="lead">先做一次免费诊断。看完报告，再决定要不要买、买哪一档。</p>
+    </div>
+
+    <div class="pricing">
+      <article class="plan reveal">
+        <p class="plan__name">免费体验版</p>
+        <p class="plan__price">免费</p>
+        <p class="plan__desc">先看清问题：AI 认识你吗？说对了吗？</p>
+        <ul>
+          <li>基础品牌诊断</li>
+          <li>少量问题测试</li>
+          <li>简版诊断报告</li>
+        </ul>
+      </article>
+
+      <article class="plan reveal">
+        <p class="plan__name">基础版</p>
+        <p class="plan__price">3,999<small>元 / 年</small></p>
+        <p class="plan__desc">把基础事实立起来，先能被搜到。</p>
+        <ul>
+          <li>企业 AI 经营档案</li>
+          <li>基础官网能力</li>
+          <li>核心问题监测</li>
+          <li>基础知识内容</li>
+        </ul>
+      </article>
+
+      <article class="plan plan--featured reveal">
+        <p class="plan__name">增长版 · 最常选</p>
+        <p class="plan__price">7,999<small>元 / 年</small></p>
+        <p class="plan__desc">多产品、多平台，开始进入推荐场景。</p>
+        <ul>
+          <li>企业知识库</li>
+          <li>多产品档案</li>
+          <li>行业问题库</li>
+          <li>多平台监测</li>
+        </ul>
+      </article>
+
+      <article class="plan reveal">
+        <p class="plan__name">专业版</p>
+        <p class="plan__price">15,800<small>元 / 年</small></p>
+        <p class="plan__desc">多业务线并行，把运营交给 Agent。</p>
+        <ul>
+          <li>多业务线管理</li>
+          <li>Agent 运营</li>
+          <li>竞品分析</li>
+          <li>线索分析</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="pricing__note reveal">
+      <span>企业定制版 39,800 元起：多品牌、多官网、私有化</span>
+      <span>支持年付 / 季付</span>
+      <span>首季度按验收结果结算</span>
+      <span>未达约定指标免费延期</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 90 天 ================= -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">合作节奏</p>
+      <h2>前 90 天，<br>只验证三件事。</h2>
+    </div>
+
+    <div class="timeline">
+      <article class="phase reveal">
+        <p class="phase__when">DAY 1 – 30</p>
+        <h3>验证需求</h3>
+        <ul>
+          <li>访谈与企业资料梳理</li>
+          <li>建立基准问题集</li>
+          <li>跑出第一份基线报告</li>
+        </ul>
+      </article>
+
+      <article class="phase reveal">
+        <p class="phase__when">DAY 31 – 60</p>
+        <h3>验证能力</h3>
+        <ul>
+          <li>企业档案与官网结构落地</li>
+          <li>内容与信源建设</li>
+          <li>第一次复测对比</li>
+        </ul>
+      </article>
+
+      <article class="phase reveal">
+        <p class="phase__when">DAY 61 – 90</p>
+        <h3>验证商业</h3>
+        <ul>
+          <li>咨询入口与线索归因</li>
+          <li>季度验收报告</li>
+          <li>决定续费与扩展</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section section--bg" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow">常见问题</p>
+      <h2>你可能想问的。</h2>
+    </div>
+
+    <div class="faq reveal">
+      <details>
+        <summary>GEO 和 SEO 有什么区别？</summary>
+        <div class="answer">SEO 争的是搜索结果里的网页位置，用户还要点进去看；GEO 争的是 AI 答案里的品牌提及、描述准确性和推荐位。两者不冲突：官网能被搜索引擎收录，也是 AI 能抓取的前提。我们做 GEO，但会把基础的技术可读性一起修好。</div>
+      </details>
+
+      <details>
+        <summary>多久能看到变化？</summary>
+        <div class="answer">技术类问题（可抓取、结构化、事实错误）通常 2–4 周能看到改善；涉及第三方信源和内容覆盖的，一般 1–3 个月进入稳定区间。AI 平台本身有更新节奏，我们把预期写进验收口径，而不是口头承诺。</div>
+      </details>
+
+      <details>
+        <summary>你们能保证排第一吗？</summary>
+        <div class="answer">不能，任何这么承诺的都在骗你。AI 回答有随机性，同一问题不同时间答案可能不同。我们保证的是：固定问题集下的提及率、信息准确率、引用率等指标可测量、可追溯，并按季度验收。</div>
+      </details>
+
+      <details>
+        <summary>需要我们配合什么？</summary>
+        <div class="answer">初期需要你提供一次基础资料（公司、产品、资质、案例、FAQ），并对事实做一次确认。之后每月大约 1 小时：看一眼报告，确认内容口径。剩下的由平台和我们的运营完成。</div>
+      </details>
+
+      <details>
+        <summary>数据怎么保证是真的？</summary>
+        <div class="answer">每条记录都保留原始回答、提问时间、平台和引用来源，支持客户回放复核。指标定义写进合同附件，避免"看起来很努力但说不清"的情况。</div>
+      </details>
+
+      <details>
+        <summary>会不会有合规风险？</summary>
+        <div class="answer">我们不做批量灌水、不做伪造评测、不做"投毒式"语料污染。内容遵守《生成式人工智能服务管理暂行办法》与广告法，AI 生成内容按标识办法处理。宁可慢，不做会反噬的事。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="section cta" id="contact">
+  <div class="container cta__grid">
+    <div>
+      <p class="eyebrow" style="color:var(--sand)">下一步</p>
+      <h2>先花 10 分钟，<br>看看 AI 眼里的你。</h2>
+      <p class="lead">提交企业名称与官网，我们跑 30 条行业问题，出一份免费诊断报告。</p>
+      <ul class="cta__points">
+        <li>不需要注册，不需要装软件</li>
+        <li>覆盖豆包、DeepSeek、元宝、Kimi 等主流入口</li>
+        <li>报告含问题清单与优先改进建议</li>
+      </ul>
+    </div>
+
+    <form class="form" id="leadForm" novalidate>
+      <h3>预约免费 AI 品牌诊断</h3>
+      <p class="hint">我们会在 1 个工作日内联系你。</p>
+
+      <div class="field">
+        <label for="company">企业名称</label>
+        <input id="company" name="company" type="text" placeholder="例如：某某净水科技有限公司" required>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="website">官网</label>
+          <input id="website" name="website" type="url" placeholder="https://">
+        </div>
+        <div class="field">
+          <label for="industry">行业</label>
+          <select id="industry" name="industry">
+            <option value="">请选择</option>
+            <option>工业制造</option>
+            <option>消费品牌</option>
+            <option>企业服务</option>
+            <option>技术 / API 服务</option>
+            <option>教育培训</option>
+            <option>本地生活</option>
+            <option>其他</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="contact">联系方式（微信 / 手机 / 邮箱）</label>
+        <input id="contact" name="contact" type="text" placeholder="方便联系到你的方式" required>
+      </div>
+
+      <button class="btn btn--primary" type="submit">提交，获取免费诊断</button>
+      <p class="fine">提交即表示同意我们仅将信息用于本次诊断联系。</p>
+
+      <div class="form__wechat">
+        <img src="assets/wechat-qr.png" alt="GEO-Ready 微信二维码" width="76" height="76">
+        <div>
+          <b>也可以直接加微信</b>
+          <span>贾女士 · 18434071082</span>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= 页脚 ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <a class="brand" href="#top">
+          <img src="assets/logo.svg" alt="" width="30" height="30">
+          <span>GEO<b>-</b>Ready</span>
+        </a>
+        <p class="footer__desc">面向中小企业的 AI 经营基础设施。让企业被 AI 发现、准确理解、持续推荐。</p>
+      </div>
+
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#product">企业 AI 经营档案</a></li>
+          <li><a href="#product">GEO 原生官网</a></li>
+          <li><a href="#product">AI 品牌监测</a></li>
+          <li><a href="#product">GEO 智能运营</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>了解</h4>
+        <ul>
+          <li><a href="#method">方法论 5R</a></li>
+          <li><a href="#cases">行业方案</a></li>
+          <li><a href="#pricing">定价</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>联系</h4>
+        <div class="footer__contact">
+          <img class="qr" src="assets/wechat-qr.png" alt="添加微信咨询" width="88" height="88">
+          <ul>
+            <li>联系人：贾女士</li>
+            <li>电话：<a href="tel:+8618434071082">18434071082</a></li>
+            <li>邮箱：<a href="mailto:geoready@163.com">geoready@163.com</a></li>
+            <li class="dim">扫码添加微信</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2026 GEO-Ready. 保留所有权利。</span>
+      <span>本页数据来源：CNNIC、Mersel AI；示例与指标为界面示意。</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
