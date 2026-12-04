@@ -27,6 +27,35 @@
     });
   }
 
+  /* 页内锚点：统一滚动行为，并让"重复点击同一个按钮"也能回到目标 */
+  var navHeight = function () {
+    var n = document.getElementById('nav');
+    return n ? n.offsetHeight : 0;
+  };
+  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
+    link.addEventListener('click', function (e) {
+      var id = link.getAttribute('href').slice(1);
+      if (!id) return;
+      var target = document.getElementById(id);
+      if (!target) return;
+      e.preventDefault();
+
+      var top = target.getBoundingClientRect().top + window.pageYOffset - navHeight() - 12;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      window.scrollTo({ top: Math.max(top, 0), behavior: reduce ? 'auto' : 'smooth' });
+
+      /* 更新地址栏但不触发二次跳转 */
+      if (history.pushState) history.pushState(null, '', '#' + id);
+      else location.hash = '#' + id;
+
+      /* 移动端菜单里的链接，点完顺手收起菜单 */
+      if (nav && nav.classList.contains('is-open')) {
+        nav.classList.remove('is-open');
+        if (toggle) toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+  });
+
   /* 滚动进场 */
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && items.length) {
