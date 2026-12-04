@@ -27,6 +27,39 @@
     });
   }
 
+
+  /* Hero 示例卡：自动轮播 + 圆点切换 */
+  var chat = document.querySelector('[data-chat]');
+  if (chat) {
+    var slides = chat.querySelectorAll('.chat__slide');
+    var dots = chat.querySelectorAll('.chat__dot');
+    var current = 0, timer = null;
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function show(n) {
+      current = (n + slides.length) % slides.length;
+      slides.forEach(function (s, i) { s.classList.toggle('is-on', i === current); });
+      dots.forEach(function (d, i) {
+        d.classList.toggle('is-on', i === current);
+        d.setAttribute('aria-selected', i === current ? 'true' : 'false');
+      });
+    }
+    function start() {
+      if (reduceMotion || timer) return;
+      timer = setInterval(function () { show(current + 1); }, 6000);
+    }
+    function stop() { clearInterval(timer); timer = null; }
+
+    dots.forEach(function (d, i) {
+      d.addEventListener('click', function () { stop(); show(i); start(); });
+    });
+    chat.addEventListener('mouseenter', stop);
+    chat.addEventListener('mouseleave', start);
+    chat.addEventListener('focusin', stop);
+    chat.addEventListener('focusout', start);
+    start();
+  }
+
   /* 页内锚点：统一滚动行为，并让"重复点击同一个按钮"也能回到目标 */
   var navHeight = function () {
     var n = document.getElementById('nav');

@@ -285,8 +285,27 @@ p { margin: 0; }
   z-index: -1;
 }
 .chat__bar { display: flex; align-items: center; gap: 8px; margin-bottom: 18px; }
-.chat__dot { width: 7px; height: 7px; border-radius: 50%; background: var(--line); }
-.chat__dot--on { background: var(--brand); }
+.chat__dots { display: inline-flex; gap: 6px; }
+.chat__dot {
+  width: 7px; height: 7px; padding: 0; border: 0; border-radius: 50%;
+  background: var(--line); cursor: pointer; transition: background .2s ease, transform .2s ease;
+}
+.chat__dot:hover { background: var(--line); transform: scale(1.25); }
+.chat__dot.is-on { background: var(--brand); }
+
+/* 多张示例卡叠在同一格里，高度取最大值，切换时不跳动 */
+.chat__stage { display: grid; }
+.chat__slide {
+  grid-area: 1 / 1;
+  opacity: 0; visibility: hidden;
+  transform: translateY(4px);
+  transition: opacity .35s ease, transform .35s ease, visibility .35s;
+}
+.chat__slide.is-on { opacity: 1; visibility: visible; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .chat__slide { transition: none; }
+}
 .chat__label { margin-left: auto; font-size: 11px; color: var(--muted-2); letter-spacing: .06em; }
 
 .bubble {
