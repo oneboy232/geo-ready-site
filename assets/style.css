@@ -43,7 +43,11 @@
 
 * { box-sizing: border-box; }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  /* 锚点跳转时给吸顶导航留出空间，避免目标标题被盖住 */
+  scroll-padding-top: 88px;
+}
 
 body {
   margin: 0;
@@ -679,6 +683,7 @@ p { margin: 0; }
     border-bottom: 1px solid var(--line);
   }
   .nav.is-open .nav__links a { padding: 10px 0; font-size: 16px; width: 100%; }
+  html { scroll-padding-top: 76px; }
 
   .grid--2, .grid--3, .value-grid, .compare, .modules, .cases,
   .timeline, .stats__grid, .r5, .loop, .field-row, .pricing { grid-template-columns: 1fr; }
