@@ -73,7 +73,7 @@
   }
 
   /* 表单：前端校验 + 占位提交 */
-  var form = document.getElementById('leadForm');
+  var form = document.getElementById('book');
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();

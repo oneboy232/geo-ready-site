@@ -671,7 +671,9 @@ p { margin: 0; }
 }
 
 @media (max-width: 768px) {
-  .nav__links, .nav__actions .btn--ghost { display: none; }
+  .nav__links { display: none; }
+  .nav__actions { gap: 8px; }
+  .nav__actions .btn { height: 36px; padding: 0 12px; font-size: 13px; }
   .nav__toggle { display: inline-flex; }
   .nav.is-open .nav__links {
     display: flex;
