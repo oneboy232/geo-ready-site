@@ -315,7 +315,7 @@ p { margin: 0; }
   font-size: 14px;
   line-height: 1.75;
 }
-.bubble--q { background: var(--brand-900); color: #EDF3FF; border-bottom-left-radius: 4px; }
+.bubble--q { background: var(--brand); color: #fff; border-bottom-left-radius: 4px; }
 .bubble--a { background: var(--bg); color: var(--ink-2); margin-top: 10px; border-bottom-left-radius: 4px; }
 .bubble--a mark { white-space: nowrap;
   background: var(--tint-2);
