@@ -8,7 +8,7 @@
   --brand: #026FFE;
   --brand-600: #0359C7;
   --brand-700: #0245A6;
-  --brand-900: #0A1B38;
+  --brand-900: #04265E;
   --tint: #E8F1FF;
   --tint-2: #D7E7FF;
   --sand: #7CC4FF;
@@ -127,7 +127,7 @@ p { margin: 0; }
 .br-lg { display: none; }
 @media (min-width: 900px) { .br-lg { display: inline; } }
 
-.section--ink .lead { color: #A9C6C0; }
+.section--ink .lead { color: #A9C2E6; }
 
 /* ---------- 按钮 ---------- */
 .btn {
@@ -398,7 +398,7 @@ p { margin: 0; }
 .card--flat:hover { transform: none; }
 .card--brand { background: var(--brand); border-color: var(--brand); color: #fff; }
 .card--brand h3 { color: #fff; }
-.card--brand p { color: #CDE7E2; }
+.card--brand p { color: #CDE0FA; }
 .card--brand .card__num { color: var(--sand); }
 
 /* 价值：两块大卡 */
@@ -450,7 +450,7 @@ p { margin: 0; }
   position: absolute; left: 0; top: 0;
   font-size: 14px; font-weight: 700;
 }
-.compare__col--bad li::before { content: "×"; color: #B9C4C1; }
+.compare__col--bad li::before { content: "×"; color: #B9C6DB; }
 .compare__col--good li { color: var(--ink); }
 .compare__col--good li::before { content: "✓"; color: var(--brand); }
 
@@ -551,10 +551,10 @@ p { margin: 0; }
 }
 .plan--featured { background: var(--brand); border-color: var(--brand); color: #fff; }
 .plan__name { font-size: 14px; font-weight: 600; color: var(--muted); }
-.plan--featured .plan__name { color: #B9DFD8; }
+.plan--featured .plan__name { color: #B9D5F5; }
 .plan__price { margin: 10px 0 4px; font-size: 30px; font-weight: 700; letter-spacing: -.02em; }
 .plan__price small { font-size: 13px; font-weight: 500; color: var(--muted-2); margin-left: 4px; }
-.plan--featured .plan__price small { color: #A9D3CB; }
+.plan--featured .plan__price small { color: #A9C9F0; }
 .plan__desc { font-size: 13px; color: var(--muted); min-height: 44px; }
 .plan--featured .plan__desc { color: #BBD5FF; }
 .plan ul { list-style: none; margin: 18px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line); display: grid; gap: 10px; }
