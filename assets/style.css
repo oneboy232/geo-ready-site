@@ -184,6 +184,7 @@ p { margin: 0; }
 }
 
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -.01em; }
+.brand img { width: auto; height: 22px; }
 .brand__wordmark { height: 22px; width: auto; display: block; }
 .brand span { font-size: 17px; }
 .brand b { color: var(--brand); font-weight: 700; }
