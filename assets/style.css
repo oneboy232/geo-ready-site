@@ -162,6 +162,8 @@ p { margin: 0; }
 
 .btn--sm { height: 40px; padding: 0 18px; font-size: 14px; }
 
+b { color: var(--brand); }
+
 /* ---------- 导航 ---------- */
 .nav {
   position: sticky;
@@ -429,7 +431,7 @@ p { margin: 0; }
   background: var(--brand);
   transform: rotate(45deg);
 }
-.value li b { font-size: 15px; }
+.value li b { font-size: 15px; color: var(--brand); }
 .value li span { font-size: 13.5px; color: var(--muted); line-height: 1.75; }
 
 /* ---------- 对比 ---------- */
@@ -486,7 +488,7 @@ p { margin: 0; }
 
 .loop { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .loop__item { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
-.loop__item b { font-family: var(--mono); font-size: 11px; color: var(--muted-2); letter-spacing: .1em; }
+.loop__item b { font-family: var(--mono); font-size: 11px; color: var(--brand); letter-spacing: .1em; }
 .loop__item h4 { font-size: 15.5px; margin: 10px 0 8px; color: var(--brand-700); }
 .loop__item p { font-size: 13px; color: var(--muted); line-height: 1.75; }
 
@@ -518,7 +520,7 @@ p { margin: 0; }
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: var(--brand-700);
+  color: var(--brand);
   font-size: 15px;
 }
 .base-band b::before {
@@ -651,6 +653,7 @@ p { margin: 0; }
 .form .fine { font-size: 11.5px; color: var(--muted-2); text-align: center; }
 
 /* ---------- 页脚 ---------- */
+.footer b { color: inherit; }
 .footer { background: var(--brand-900); color: #9FB4D6; padding-block: 56px 32px; font-size: 13.5px; }
 .footer__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 40px; }
 .footer h4 { color: #fff; font-size: 13px; letter-spacing: .04em; margin-bottom: 14px; }
@@ -733,7 +736,7 @@ p { margin: 0; }
   background: #fff;
   padding: 4px;
 }
-.form__wechat b { display: block; font-size: 13px; color: var(--ink); }
+.form__wechat b { display: block; font-size: 13px; color: var(--brand); }
 .form__wechat span { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
 
 .footer__contact { display: flex; gap: 14px; align-items: flex-start; }
